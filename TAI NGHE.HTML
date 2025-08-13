@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Tai Nghe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Tổng thể */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.3); /* Glassmorphism */
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.3s ease;
+        }
+
+        header.scrolled {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        header nav a:hover {
+            color: #007bff;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 20px;
+            background-color: #eaeaea;
+            border-radius: 10px;
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h1 {
+            font-size: 2rem;
+            color: #333;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        .hero img {
+            max-width: 50%;
+            border-radius: 10px;
+        }
+
+        /* Features Section */
+        .features {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        .feature-item.fade-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gallery Section */
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 60px;
+            align-items: center;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .thumbnails {
+            display: flex;
+            gap: 20px;
+        }
+
+        .thumbnail {
+            width: 100px;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .thumbnail:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        footer .social-links a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.2rem;
+        }
+
+        footer .social-links a:hover {
+            color: #007bff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header nav ul {
+                display: none;
+            }
+
+            header .logo {
+                font-size: 1.2rem;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">TaiNghePro</div>
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#features">Tính năng</a></li>
+                <li><a href="#gallery">Thư viện ảnh</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Âm Thanh Vượt Trội - Tự Do Tuyệt Đối</h1>
+                <p>Trải nghiệm âm thanh chất lượng cao với tai nghe không dây hiện đại, thiết kế thoải mái, pin lâu dài và công nghệ chống ồn chủ động.</p>
+                <button>Mua Ngay</button>
+            </div>
+            <img src="https://bizweb.dktcdn.net/100/451/485/files/mau-sac-tai-nghe-beoplay-h100.jpg?v=1725598521403" alt="Tai Nghe">
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="feature-item">
+                <img src="https://cdn.shopify.com/s/files/1/0298/6259/2571/files/WH-CH520_In-Situation_Pink_Cropped-Large_fda34490-4831-43b8-adfc-fb8eb7c6f2fe.jpg?v=1745288144" alt="Chống ồn">
+                <h3>Chống ồn chủ động</h3>
+                <p>Loại bỏ tiếng ồn xung quanh, cho âm thanh trong trẻo và tập trung tối đa.</p>
+            </div>
+            <div class="feature-item">
+                <img src="https://sony.scene7.com/is/image/sonyglobalsolutions/Battery_mobile?$mediumstaticimagehotspot$&fmt=png-alpha" alt="Pin 24 giờ">
+                <h3>Pin 24 giờ</h3>
+                <p>Thời lượng pin dài, thoải mái sử dụng cả ngày mà không lo gián đoạn.</p>
+            </div>
+            <div class="feature-item">
+                <img src="https://bizweb.dktcdn.net/100/451/485/files/mau-sac-tai-nghe-sony-1000xm6.jpg?v=1748245985151" alt="Bluetooth">
+                <h3>Kết nối Bluetooth 5.2</h3>
+                <p>Truyền tín hiệu ổn định, nhanh chóng và tiết kiệm năng lượng.</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <img class="main-image" src="https://bizweb.dktcdn.net/100/451/485/files/tai-nghe-sony-1000-xm6.jpg?v=1748245938560" alt="Hình ảnh sản phẩm">
+            <div class="thumbnails">
+                <img class="thumbnail" src="https://via.placeholder.com/100x100.png?text=Ảnh+1" alt="Ảnh 1">
+                <img class="thumbnail" src="https://via.placeholder.com/100x100.png?text=Ảnh+2" alt="Ảnh 2">
+                <img class="thumbnail" src="https://via.placeholder.com/100x100.png?text=Ảnh+3" alt="Ảnh 3">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>© 2025 TaiNghePro. Tất cả quyền được bảo vệ.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script>
+        // Thay đổi ảnh lớn khi nhấp vào ảnh thumbnail
+        const thumbnails = document.querySelectorAll('.thumbnail');
+        const mainImage = document.querySelector('.main-image');
+
+        thumbnails.forEach((thumbnail) => {
+            thumbnail.addEventListener('click', () => {
+                mainImage.src = thumbnail.src;
+            });
+        });
+
+        // Thay đổi nền của header khi cuộn trang
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Thêm hiệu ứng fade-in cho Features
+        const features = document.querySelectorAll('.feature-item');
+        window.addEventListener('scroll', () => {
+            const scrollPosition = window.scrollY + window.innerHeight;
+            features.forEach((feature) => {
+                if (scrollPosition > feature.offsetTop + 100) {
+                    feature.classList.add('fade-in');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
